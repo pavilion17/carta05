@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Carta de San Valentín</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+   
+
+<div class="valentines-day">
+  <div class="envelope"></div>
+  <div class="heart"></div>
+  <div class="text"> PARA: <br> Mi Monse hermosa💖</div>
+  <div class="front"></div>
+</div>
+
+<div id="card">
+  <div class="side one"></div>
+  <div class="side two">
+    <h2>Para ti mi niña hermosa🥺</h2>
+    <p>No sabes lo mucho que valoro nuestra relacion no te enojes por favor mi niña hermosa😫
+      Epero que veas el programa mi amor sabes que todo lo hago con amor para ti, todo todo haria lo que fuera para que me perdones 
+      por ti yo podria ir hasta el fin del mundo por favor amor perdoname por lo de hoy sabes que a mi me gusta compartir mucho el tiempo contigo
+      me siento muy mal por lo que hice, TE AMOOOOO MI NIÑA PERDON😣 
+    </p>
+  </div>
+</div>
+<audio id="miMusica" autoplay loop>
+    <source src="Photograph.mp3" type="audio/mpeg/mp3">
+    Tu navegador no soporta audio.
+  </audio>
+
+  <script>
+    // Forzar que suene al hacer el primer clic
+    document.addEventListener("click", () => {
+      const audio = document.getElementById("miMusica");
+      audio.play();
+    });
+  </script>
+
+<script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js'></script>
+<script src="./script.js"></script>
+
+</body>
+</html>
